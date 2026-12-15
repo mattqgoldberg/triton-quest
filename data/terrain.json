@@ -1,0 +1,10 @@
+{
+ "cols": 452,
+ "rows": 418,
+ "step": 6.0,
+ "minX": -1355.5752420672707,
+ "minZ": -1252.3442714247706,
+ "minH": 31.573866763422195,
+ "maxH": 135.6301375850623,
+ "source": "AWS Terrain Tiles (Terrarium), Mapzen/USGS 3DEP etc."
+}

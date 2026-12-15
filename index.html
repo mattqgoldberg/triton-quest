@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Triton Quest</title>
+    <link rel="icon" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Triton Quest" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#182b49" />
+    <script type="module" crossorigin src="./assets/main-qiXHClLb.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three.module-C39vRwXi.js">
+    <link rel="modulepreload" crossorigin href="./assets/character-BRfYujP-.js">
+    <link rel="modulepreload" crossorigin href="./assets/pixel-CLst9-CU.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-DGF1h7p-.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud" class="hidden">
+      <div id="side">
+        <div class="toolbar">
+          <button id="view-btn" class="touch-only" aria-label="First person" aria-pressed="false">
+            <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true">
+              <path d="M2 12Q12-4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+          <button id="fs-btn" title="Fullscreen" aria-label="Fullscreen" hidden>⛶</button>
+          <button id="gfx-btn" aria-label="Settings">⚙</button>
+        </div>
+        <button id="map-btn" aria-label="Campus map (M)">
+          <canvas id="minimap" width="200" height="200"></canvas>
+          <span id="clock"></span>
+        </button>
+      </div>
+      <i id="crosshair"></i>
+      <button id="prompt"></button>
+      <div id="touch-controls" class="touch-only">
+        <div class="flight-actions">
+          <button id="fly-btn">Exit flight</button>
+          <button id="boost" aria-pressed="false">Boost</button>
+        </div>
+        <div id="stick" aria-label="Move"><i></i></div>
+        <button id="jump">Jump</button>
+        <button id="descend">Down</button>
+      </div>
+      <div id="overlay" class="hidden"><div id="overlay-inner"></div></div>
+      <div id="keys">WASD move · Shift sprint · Space jump · E interact · V view · M map · O settings</div>
+      <div id="attrib">© OpenStreetMap contributors (ODbL) · AWS Terrain Tiles</div>
+    </div>
+
+    <div id="title">
+      <div class="title-card">
+        <h1>Triton Quest</h1>
+
+        <p id="load-status">Loading campus…</p>
+        <button id="start" disabled>Start</button>
+        <p><button id="gfx-title" class="link">Graphics &amp; audio</button></p>
+      </div>
+    </div>
+
+  </body>
+</html>

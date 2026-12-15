@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Style Lab</title>
+    <link rel="icon" href="./favicon.svg" />
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #111; font: 14px system-ui, sans-serif; }
+      canvas { display: block; }
+      #bar { position: fixed; top: 12px; left: 12px; display: flex; gap: 6px; flex-wrap: wrap; max-width: calc(100% - 24px); }
+      #bar button { font: 600 13px system-ui; padding: 6px 10px; border-radius: 8px; border: 1px solid #fff3; background: #182b49cc; color: #fff; cursor: pointer; }
+      #bar button.on { background: #ffcd00; color: #182b49; }
+      #label { position: fixed; bottom: 14px; left: 14px; color: #fff; text-shadow: 0 1px 4px #000; }
+      #label b { font-size: 20px; display: block; }
+      body.clean #bar { display: none; }
+    </style>
+    <script type="module" crossorigin src="./assets/stylelab-Box4bRcO.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/three.module-C39vRwXi.js">
+    <link rel="modulepreload" crossorigin href="./assets/character-BRfYujP-.js">
+    <link rel="modulepreload" crossorigin href="./assets/OrbitControls-CQ2LwYqV.js">
+  </head>
+  <body>
+    <div id="bar"></div>
+    <div id="label"></div>
+  </body>
+</html>
